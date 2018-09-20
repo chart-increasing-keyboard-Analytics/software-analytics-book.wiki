@@ -11,9 +11,9 @@ At least have the following research questions:
    * Future Research from papers in current state of art.
 
 ## Specific feedback
- * The term 'build scripts' might be unnecessarily narrow
+ * ~The term 'build scripts' might be unnecessarily narrow~
  * Everything should go smoothly is vague
- * Be more clear about how papers are found
+ * ~Be more clear about how papers are found~
  * Group papers per Rq
- * Fix typos
+ * ~Fix typos~
  
