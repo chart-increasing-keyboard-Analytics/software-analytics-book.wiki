@@ -1,4 +1,13 @@
 # Week 1
+
+Kitchenham should be followed more closely.
+
+At least have the following research questions:
+ * What is the current state of the art?
+ * What is the current state of practice?
+ * What will be future research?
+
+## Specific feedback
  * The term 'build scripts' might be unnecessarily narrow
  * Everything should go smoothly is vague
  * Be more clear about how papers are found
