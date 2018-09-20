@@ -4,11 +4,11 @@ Kitchenham should be followed more closely.
 
 At least have the following research questions:
  * What is the current state of the art?
-  * Papers from 2017/2018
+   * Papers from 2017/2018
  * What is the current state of practice?
-  * Older papers which have a lot of references.
+   * Older papers which have a lot of references.
  * What will be future research?
-  * Future Research from papers in current state of art.
+   * Future Research from papers in current state of art.
 
 ## Specific feedback
  * The term 'build scripts' might be unnecessarily narrow
